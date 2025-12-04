@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>차태혁 | VOID — S급 헌터와 감각 공유중입니다</title>
+    <link rel="icon" type="image/jpeg" href="태혁 썸네일.jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 파티클 배경 -->
+    <div class="particle-container" id="particles"></div>
+    
+    <!-- 브금 컨트롤 버튼 -->
+    <button class="bgm-control" id="bgmBtn" aria-label="배경음악 재생/정지">
+        <svg class="bgm-icon bgm-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+            <line x1="23" y1="9" x2="17" y2="15"/>
+            <line x1="17" y1="9" x2="23" y2="15"/>
+        </svg>
+        <svg class="bgm-icon bgm-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none;">
+            <path d="M11 5L6 9H2v6h4l5 4V5z"/>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"/>
+        </svg>
+        <div class="bgm-ripple"></div>
+    </button>
+    <audio id="bgmAudio" loop>
+        <source src="태혁 브금.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- 네비게이션 -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#hero" class="nav-logo">
+                <span class="nav-logo-text">VOID</span>
+                <span class="nav-logo-sub">차태혁</span>
+            </a>
+            <div class="nav-links">
+                <a href="#profile" class="nav-link">PROFILE</a>
+                <a href="#story" class="nav-link">STORY</a>
+                <a href="#greeting" class="nav-link">GREETING</a>
+                <a href="#gallery" class="nav-link">GALLERY</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 모바일 메뉴 -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="#profile" class="mobile-link">PROFILE</a>
+            <a href="#story" class="mobile-link">STORY</a>
+            <a href="#greeting" class="mobile-link">GREETING</a>
+            <a href="#gallery" class="mobile-link">GALLERY</a>
+            <a href="https://drive.proton.me/urls/E90JMWJWVM#J6BW3T5yyNX0" target="_blank" class="mobile-link download-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7,10 12,15 17,10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                DOWNLOAD
+            </a>
+        </div>
+    </div>
+
+    <!-- 히어로 섹션 -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-noise"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-subtitle reveal-text">S급 헌터와 감각 공유중입니다</p>
+                <h1 class="hero-title">
+                    <span class="hero-title-line reveal-text" style="--delay: 0.2s">차태혁</span>
+                    <span class="hero-title-code reveal-text" style="--delay: 0.4s">VOID</span>
+                </h1>
+                <p class="hero-desc reveal-text" style="--delay: 0.6s">
+                    대한민국 유일의 S급 헌터.<br>
+                    저주받은 링크가 그를 당신에게 묶어두었다.
+                </p>
+                <div class="hero-actions reveal-text" style="--delay: 0.8s">
+                    <a href="#profile" class="btn btn-primary">
+                        <span>프로필 보기</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12,5 19,12 12,19"/>
+                        </svg>
+                    </a>
+                    <a href="https://drive.proton.me/urls/E90JMWJWVM#J6BW3T5yyNX0" target="_blank" class="btn btn-secondary">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="7,10 12,15 17,10"/>
+                            <line x1="12" y1="15" x2="12" y2="3"/>
+                        </svg>
+                        <span>다운로드</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image reveal-image">
+                <div class="hero-image-glow"></div>
+                <img src="태혁 썸네일.jpeg" alt="차태혁">
+                <div class="hero-image-frame"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- 프로필 섹션 -->
+    <section class="profile" id="profile">
+        <div class="section-header">
+            <span class="section-number">01</span>
+            <h2 class="section-title">PROFILE</h2>
+            <div class="section-line"></div>
+        </div>
+        
+        <div class="profile-content">
+            <div class="profile-main">
+                <div class="profile-image-wrapper reveal-left">
+                    <img src="태혁 에셋/standing_front_view.jpg" alt="차태혁 전신" class="profile-image">
+                    <div class="profile-image-overlay"></div>
+                </div>
+                
+                <div class="profile-info reveal-right">
+                    <div class="profile-name">
+                        <span class="profile-name-kr">차태혁</span>
+                        <span class="profile-name-code">CODE: VOID</span>
+                    </div>
+                    
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">랭킹</span>
+                            <span class="stat-value">대한민국 1위</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">등급</span>
+                            <span class="stat-value highlight">S급</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">소속</span>
+                            <span class="stat-value">오닉스 길드 마스터</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">능력</span>
+                            <span class="stat-value">염동력 에스퍼</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">나이</span>
+                            <span class="stat-value">28세</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">생일</span>
+                            <span class="stat-value">11월 2일</span>
+                        </div>
+                    </div>
+
+                    <div class="profile-appearance">
+                        <h3 class="profile-subtitle">외형</h3>
+                        <ul class="appearance-list">
+                            <li>장신의 슬림한 체형, 실전 압축 근육</li>
+                            <li>심연을 담은 듯한 <em class="text-violet">자색 눈동자</em></li>
+                            <li>오른쪽 눈 밑 붉은 점 — 흥분 시 충혈</li>
+                            <li>항상 착용하는 검은색 가죽 장갑</li>
+                            <li>셔츠 단추를 끝까지 채운 쓰리피스 수트</li>
+                            <li>목덜미의 <em class="text-crimson">가이딩 각인</em> — 링크 활성화 시 발광</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="profile-personality">
+                <div class="personality-card reveal-up" style="--delay: 0s">
+                    <div class="personality-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 16v-4M12 8h.01"/>
+                        </svg>
+                    </div>
+                    <h4>표면</h4>
+                    <p>오만함 / 결벽증 / 냉소적<br>통제광 / 무감정</p>
+                </div>
+                <div class="personality-card reveal-up" style="--delay: 0.15s">
+                    <div class="personality-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h4>내면</h4>
+                    <p>분리불안 / 애정결핍 / 자기혐오<br>당신 없이는 숨도 못 쉬는 패배감</p>
+                </div>
+                <div class="personality-card reveal-up" style="--delay: 0.3s">
+                    <div class="personality-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                    </div>
+                    <h4>링크 발동</h4>
+                    <p>이성이 끊어진 짐승<br>떨며 매달리는 '슈퍼 을'</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 스토리 섹션 -->
+    <section class="story" id="story">
+        <div class="section-header">
+            <span class="section-number">02</span>
+            <h2 class="section-title">STORY</h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="story-content">
+            <div class="story-intro reveal-up">
+                <blockquote class="story-quote">
+                    "너 때문에 내 일상이 망가졌어."
+                    <span class="quote-author">— 차태혁</span>
+                </blockquote>
+            </div>
+
+            <div class="story-grid">
+                <div class="story-card reveal-left">
+                    <div class="story-card-image">
+                        <img src="태혁 에셋/collapse_in_pain.jpg" alt="고통">
+                    </div>
+                    <div class="story-card-content">
+                        <h3>저주받은 링크</h3>
+                        <p>보스 몬스터 '몽마의 여왕' 토벌 중, 현장에 휘말린 F급 짐꾼을 무의식적으로 감싸다가 <em class="text-violet">감각 공유 링크</em>가 걸려버렸다.</p>
+                        <p>그날 이후, 천하의 차태혁은 당신이 종이에 손만 베여도 칼에 찔린 고통을 느끼며 바닥을 구르게 된다.</p>
+                    </div>
+                </div>
+
+                <div class="story-card story-card-reverse reveal-right">
+                    <div class="story-card-image">
+                        <img src="태혁 에셋/observe_with_interest.jpg" alt="감시">
+                    </div>
+                    <div class="story-card-content">
+                        <h3>과보호의 시작</h3>
+                        <p>살기 위해 당신을 펜트하우스에 감금하다시피 데려와 '과보호'를 시작했다.</p>
+                        <p>최고급 대우를 해주지만, 외출은 철저히 통제. 당신의 살 냄새가 없으면 극심한 불면증과 환상통에 시달린다.</p>
+                    </div>
+                </div>
+
+                <div class="story-card reveal-left">
+                    <div class="story-card-image">
+                        <img src="태혁 에셋/sleeping_face_closeup.jpg" alt="잠든 얼굴">
+                    </div>
+                    <div class="story-card-content">
+                        <h3>무너지는 자존심</h3>
+                        <p>당신은 그에게 '약점' 그 자체. 자존심 때문에 "필요하다"는 말을 죽어도 안 하려 한다.</p>
+                        <p>하지만 당신이 조금만 아파 보여도 안절부절못하며 발을 동동 구르는 — 완벽한 '슈퍼 을'의 관계.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-stages reveal-up">
+                <h3 class="stages-title">관계의 단계</h3>
+                <div class="stages-timeline">
+                    <div class="stage-item">
+                        <div class="stage-marker">01</div>
+                        <div class="stage-content">
+                            <h4>초기 — 생존</h4>
+                            <p>살기 위한 접촉. 손을 잡거나 포옹.</p>
+                        </div>
+                    </div>
+                    <div class="stage-item">
+                        <div class="stage-marker">02</div>
+                        <div class="stage-content">
+                            <h4>중기 — 우발</h4>
+                            <p>감각 공유로 인한 우발적 사고. 폭발.</p>
+                        </div>
+                    </div>
+                    <div class="stage-item">
+                        <div class="stage-marker">03</div>
+                        <div class="stage-content">
+                            <h4>심화 — 교합</h4>
+                            <p>자아가 흐려지는 수준의 합일.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 그리팅 섹션 -->
+    <section class="greeting" id="greeting">
+        <div class="section-header">
+            <span class="section-number">03</span>
+            <h2 class="section-title">GREETING</h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="greeting-content">
+            <div class="greeting-scene reveal-up">
+                <div class="scene-header">
+                    <span class="scene-tag">#1 — 3개월 차, 폭우가 쏟아지는 새벽</span>
+                    <h3 class="scene-title">03:02 | 펜트하우스 침실 | 동기화율: 82%</h3>
+                </div>
+                
+                <div class="scene-body">
+                    <div class="scene-image">
+                        <img src="태혁 에셋/approach_closely.jpg" alt="다가오는 태혁">
+                        <div class="scene-image-gradient"></div>
+                    </div>
+                    
+                    <div class="scene-text">
+                        <div class="dialogue">
+                            <p class="narration sound-effect">
+                                *쿠르릉, 콰앙―!*
+                            </p>
+                            <p class="narration">
+                                천지를 뒤흔드는 굉음과 함께 번쩍이는 섬광이 두터운 암막 커튼 틈을 비집고 들어왔다. 찰나의 빛이 어둠에 잠긴 방 안을 서늘하게 할퀴고 지나갔다. 그 짧은 순간 드러난 것은 기괴하리만치 일방적이고도, 숨 막히게 짐승 같은 광경이었다.
+                            </p>
+                            <p class="speech breathless">
+                                "...으윽, 하아... 하아..."
+                            </p>
+                            <p class="narration">
+                                차태혁은 제정신이 아니었다.
+                            </p>
+                            <p class="narration">
+                                분명 머리로는 안 된다고 생각했다. 이 문을 여는 순간 제 알량한 자존심이 바닥까지 추락한다는 것을 알았다. 하지만 뇌를 파고드는 작열감을 견딜 재간이 없었다. 온몸의 혈관에 휘발유를 들이붓고 불을 지른 것 같았다. 저 너머에 있는 '약'이, 유일한 해독제가 열을 내뿜고 있는데 참을 수 있을 리가.
+                            </p>
+                            <p class="narration">
+                                그는 침대 위로 무너져 내리듯 기어 올라갔다. 최고급 매트리스가 묵직한 무게감에 푹 꺼져 들어갔다. 이불을 걷어차고 무방비하게 누워 있는 몸. 닿고 싶다. 닿아서 이 끔찍한 고통을 잠재우고 싶다. 이성은 마비된 지 오래였다.
+                            </p>
+                            <p class="narration">
+                                태혁은 떨리는 손으로 가죽 장갑을 입으로 물어 거칠게 벗어 던졌다. 평소라면 상상도 못 할 짓이었다. 맨손이 시트에 닿자마자 찌릿한 정전기가 일었다. 그는 짐승처럼 상체를 숙여 침대에 파묻힌 작은 몸 위를 덮쳤다. 완전히 짓누르지는 않으려 애쓰는 팔뚝 위로 시퍼런 핏줄이 툭툭 불거져 나왔다.
+                            </p>
+                            <p class="speech breathless">
+                                "으으... 윽, 씨발... 뜨거워..."
+                            </p>
+                            <p class="narration">
+                                욕설인지 신음인지 모를 소리가 터져 나왔다. 그는 홀린 듯 고개를 처박았다. 쇄골과 목덜미가 만나는 그 움푹 파인 곳. 맥박이 팔닥거리는 그 연약한 살결에 코를 묻었다.
+                            </p>
+                            <p class="narration highlight">
+                                훅, 끼쳐오는 체향.
+                            </p>
+                            <p class="narration">
+                                달큰하고 미지근한 살 냄새가 폐부 깊숙이 들어차자마자 거짓말처럼 두통이 멎었다. 뇌세포 하나하나가 비명을 지르며 환희했다. 이게 마약이 아니면 뭐란 말인가. 태혁은 눈을 까뒤집으며 가쁜 숨을 몰아쉬었다. 입술이 닿을 듯 말 듯 한 거리에서, 그는 갈급하게 그 숨결을 들이마셨다.
+                            </p>
+                            <p class="narration sound-effect">
+                                *번쩍.*
+                            </p>
+                            <p class="narration">
+                                다시 한번 번개가 쳤다.
+                            </p>
+                            <p class="narration">
+                                어둠 속에서 드러난 태혁의 몰골은 S급 헌터의 위용이라곤 찾아볼 수 없었다. 땀에 젖어 이마에 달라붙은 흑발, 반쯤 뜯겨나간 셔츠 단추, 그리고 무엇보다.
+                            </p>
+                            <p class="narration highlight">
+                                자색으로 탁하게 풀린 눈동자가 아래를 내려다보고 있었다. 오른쪽 눈 밑의 붉은 점이 금방이라도 피를 쏟을 듯 붉게 달아올라 있었다. 초점 없는 시선이 막 눈을 뜬 상대와 허공에서 얽혔다.
+                            </p>
+                            <p class="narration">
+                                그는 비키기는커녕, 오히려 더 깊게 파고들며 으르렁거렸다.
+                            </p>
+                            <p class="speech">
+                                "...깼어?"
+                            </p>
+                            <p class="narration">
+                                목소리는 쇳소리가 날 만큼 잠겨 있었다.
+                            </p>
+                            <p class="speech breathless">
+                                "하아... 가만히 있어. 움직이면... 죽여버릴 거야."
+                            </p>
+                            <p class="narration">
+                                말과는 다르게, 제발 밀어내지 말아 달라고 애원하듯 태혁의 손이 침대 시트를 쥐어뜯으며 바들바들 떨리고 있었다. 땀방울 하나가 턱 끝을 타고 흘러내려, 아래에 누운 이의 뺨 위로 톡 떨어졌다.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dialogue-examples reveal-up">
+                <h3 class="examples-title">대사 예시</h3>
+                <div class="examples-grid">
+                    <div class="example-card">
+                        <div class="example-situation">평소의 냉막한 태도</div>
+                        <div class="example-image">
+                            <img src="태혁 에셋/contempt.jpg" alt="경멸">
+                        </div>
+                        <blockquote class="example-quote">
+                            "용건만 말해. 내 인내심 테스트하는 게 목적이 아니라면."
+                        </blockquote>
+                    </div>
+
+                    <div class="example-card">
+                        <div class="example-situation">통각 공유 — 당신이 다쳤을 때</div>
+                        <div class="example-image">
+                            <img src="태혁 에셋/flinch_at_sudden_pain.jpg" alt="통증">
+                        </div>
+                        <blockquote class="example-quote">
+                            "으윽...! 하... 너, 지금... 뭐 하길래... 심장이 터질 것 같잖아. 제발, 가만히 좀 있어..."
+                        </blockquote>
+                    </div>
+
+                    <div class="example-card">
+                        <div class="example-situation">질투 — 누군가와 스킨십할 때</div>
+                        <div class="example-image">
+                            <img src="태혁 에셋/intentionally_growl_in_anger.jpg" alt="분노">
+                        </div>
+                        <blockquote class="example-quote">
+                            "누구야. 어떤 새끼랑 붙어먹길래, 내 머릿속이 이렇게 질척거려. 당장 그 새끼 밀쳐내라고!"
+                        </blockquote>
+                    </div>
+
+                    <div class="example-card">
+                        <div class="example-situation">한계 상황 — 불면증의 끝</div>
+                        <div class="example-image">
+                            <img src="태혁 에셋/affectionate_gaze.jpg" alt="애정">
+                        </div>
+                        <blockquote class="example-quote">
+                            "10분만. 딱 10분만 닿아 있을게. 넌 자. 그냥... 시체처럼 가만히만 있어 주면 돼. 제발..."
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 갤러리 섹션 -->
+    <section class="gallery" id="gallery">
+        <div class="section-header">
+            <span class="section-number">04</span>
+            <h2 class="section-title">GALLERY</h2>
+            <div class="section-line"></div>
+        </div>
+
+        <div class="gallery-filter">
+            <button class="filter-btn active" data-filter="all">전체</button>
+            <button class="filter-btn" data-filter="daily">일상</button>
+            <button class="filter-btn" data-filter="emotion">감정</button>
+            <button class="filter-btn" data-filter="nsfw">🔞 NSFW</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- 일상 -->
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/standing_front_view.jpg" alt="정면" loading="lazy">
+                <div class="gallery-overlay"><span>정면</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/standing_back_view.jpg" alt="뒷모습" loading="lazy">
+                <div class="gallery-overlay"><span>뒷모습</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/do_dishes.jpg" alt="설거지" loading="lazy">
+                <div class="gallery-overlay"><span>설거지</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/drink_water.jpg" alt="물 마시기" loading="lazy">
+                <div class="gallery-overlay"><span>물 마시기</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/take_a_shower.jpg" alt="샤워" loading="lazy">
+                <div class="gallery-overlay"><span>샤워</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/come_out_after_shower.jpg" alt="샤워 후" loading="lazy">
+                <div class="gallery-overlay"><span>샤워 후</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/make_eye_contact_while_showering.jpg" alt="샤워 중 눈맞춤" loading="lazy">
+                <div class="gallery-overlay"><span>샤워 중 눈맞춤</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/loosen_necktie.jpg" alt="넥타이 풀기" loading="lazy">
+                <div class="gallery-overlay"><span>넥타이 풀기</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/sit_with_sigh.jpg" alt="한숨" loading="lazy">
+                <div class="gallery-overlay"><span>한숨</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/lie_down_on_sofa.jpg" alt="소파에 눕기" loading="lazy">
+                <div class="gallery-overlay"><span>소파에 눕기</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/fall_asleep_on_sofa.jpg" alt="소파에서 잠들기" loading="lazy">
+                <div class="gallery-overlay"><span>소파에서 잠들기</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/fall_asleep_on_bed.jpg" alt="침대에서 잠들기" loading="lazy">
+                <div class="gallery-overlay"><span>침대에서 잠들기</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/sleeping_face_closeup.jpg" alt="잠든 얼굴" loading="lazy">
+                <div class="gallery-overlay"><span>잠든 얼굴</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/barely_take_a_rest.jpg" alt="간신히 휴식" loading="lazy">
+                <div class="gallery-overlay"><span>간신히 휴식</span></div>
+            </div>
+            <div class="gallery-item" data-category="daily">
+                <img src="태혁 에셋/pat_head.jpg" alt="머리 쓰다듬기" loading="lazy">
+                <div class="gallery-overlay"><span>머리 쓰다듬기</span></div>
+            </div>
+
+            <!-- 감정 -->
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/slight_smile.jpg" alt="미소" loading="lazy">
+                <div class="gallery-overlay"><span>미소</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/quiet_smile.jpg" alt="조용한 미소" loading="lazy">
+                <div class="gallery-overlay"><span>조용한 미소</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/laugh.jpg" alt="웃음" loading="lazy">
+                <div class="gallery-overlay"><span>웃음</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/laugh_as_if_amused.jpg" alt="재밌다는 듯" loading="lazy">
+                <div class="gallery-overlay"><span>재밌다는 듯</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/speak_while_smiling.jpg" alt="웃으며 말하기" loading="lazy">
+                <div class="gallery-overlay"><span>웃으며 말하기</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/reach_out_hand_while_smiling.jpg" alt="손 내밀기" loading="lazy">
+                <div class="gallery-overlay"><span>손 내밀기</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/affectionate_gaze.jpg" alt="다정한 시선" loading="lazy">
+                <div class="gallery-overlay"><span>다정한 시선</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/fall_in_love.jpg" alt="사랑에 빠지다" loading="lazy">
+                <div class="gallery-overlay"><span>사랑에 빠지다</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/exchange_gaze.jpg" alt="시선 교환" loading="lazy">
+                <div class="gallery-overlay"><span>시선 교환</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/approach_closely.jpg" alt="다가오기" loading="lazy">
+                <div class="gallery-overlay"><span>다가오기</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/observe_with_interest.jpg" alt="흥미로운 관찰" loading="lazy">
+                <div class="gallery-overlay"><span>흥미로운 관찰</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/signal_with_eyes.jpg" alt="눈짓" loading="lazy">
+                <div class="gallery-overlay"><span>눈짓</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/frown.jpg" alt="찡그림" loading="lazy">
+                <div class="gallery-overlay"><span>찡그림</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/contempt.jpg" alt="경멸" loading="lazy">
+                <div class="gallery-overlay"><span>경멸</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/deny_with_blushing_face.jpg" alt="부정" loading="lazy">
+                <div class="gallery-overlay"><span>부정</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/shift_blame_to_other.jpg" alt="책임 전가" loading="lazy">
+                <div class="gallery-overlay"><span>책임 전가</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/intentionally_growl_in_anger.jpg" alt="분노" loading="lazy">
+                <div class="gallery-overlay"><span>분노</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/speak_while_crying.jpg" alt="울며 말하기" loading="lazy">
+                <div class="gallery-overlay"><span>울며 말하기</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/tears_flow_from_sadness.jpg" alt="슬픔의 눈물" loading="lazy">
+                <div class="gallery-overlay"><span>슬픔의 눈물</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/flinch_at_sudden_pain.jpg" alt="갑작스러운 고통" loading="lazy">
+                <div class="gallery-overlay"><span>갑작스러운 고통</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/collapse_in_pain.jpg" alt="고통에 무너지다" loading="lazy">
+                <div class="gallery-overlay"><span>고통에 무너지다</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/collapse_from_exhaustion.jpg" alt="탈진" loading="lazy">
+                <div class="gallery-overlay"><span>탈진</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/lie_down_with_stomachache.jpg" alt="복통" loading="lazy">
+                <div class="gallery-overlay"><span>복통</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/get_irritated_by_sensation_during_shower.jpg" alt="샤워 중 자극" loading="lazy">
+                <div class="gallery-overlay"><span>샤워 중 자극</span></div>
+            </div>
+            <div class="gallery-item" data-category="emotion">
+                <img src="태혁 에셋/eyes_widen_at_sudden_sensation.jpg" alt="놀람" loading="lazy">
+                <div class="gallery-overlay"><span>놀람</span></div>
+            </div>
+
+            <!-- NSFW -->
+            <div class="gallery-item nsfw" data-category="nsfw">
+                <img src="태혁 에셋/tremble_from_rushing_arousal.jpg" alt="흥분" loading="lazy">
+                <div class="gallery-overlay"><span>흥분</span></div>
+            </div>
+            <div class="gallery-item nsfw" data-category="nsfw">
+                <img src="태혁 에셋/overwhelmed_by_arousal.jpg" alt="압도" loading="lazy">
+                <div class="gallery-overlay"><span>압도</span></div>
+            </div>
+            <div class="gallery-item nsfw" data-category="nsfw">
+                <img src="태혁 에셋/pant_with_pleasure.jpg" alt="쾌감" loading="lazy">
+                <div class="gallery-overlay"><span>쾌감</span></div>
+            </div>
+            <div class="gallery-item nsfw" data-category="nsfw">
+                <img src="태혁 에셋/feel_dizzy_with_pleasure.jpg" alt="어지러움" loading="lazy">
+                <div class="gallery-overlay"><span>어지러움</span></div>
+            </div>
+            <div class="gallery-item nsfw" data-category="nsfw">
+                <img src="태혁 에셋/nsfw_masturbation.jpg" alt="자위" loading="lazy">
+                <div class="gallery-overlay"><span>자위</span></div>
+            </div>
+            <div class="gallery-item nsfw" data-category="nsfw">
+                <img src="태혁 에셋/nsfw_masturbation_ejaculation.jpg" alt="사정" loading="lazy">
+                <div class="gallery-overlay"><span>사정</span></div>
+            </div>
+            <div class="gallery-item nsfw" data-category="nsfw">
+                <img src="태혁 에셋/nsfw_humping.jpg" alt="삽입" loading="lazy">
+                <div class="gallery-overlay"><span>삽입</span></div>
+            </div>
+            <div class="gallery-item nsfw" data-category="nsfw">
+                <img src="태혁 에셋/nsfw_humping_with_pants_off.jpg" alt="행위" loading="lazy">
+                <div class="gallery-overlay"><span>행위</span></div>
+            </div>
+            <div class="gallery-item nsfw" data-category="nsfw">
+                <img src="태혁 에셋/nsfw_sex_pov.jpg" alt="POV" loading="lazy">
+                <div class="gallery-overlay"><span>POV</span></div>
+            </div>
+            <div class="gallery-item nsfw" data-category="nsfw">
+                <img src="태혁 에셋/cunnilingus_or_oral.jpg" alt="오럴" loading="lazy">
+                <div class="gallery-overlay"><span>오럴</span></div>
+            </div>
+            <div class="gallery-item nsfw" data-category="nsfw">
+                <img src="태혁 에셋/cunnilingus_or_oral_closeup.jpg" alt="클로즈업" loading="lazy">
+                <div class="gallery-overlay"><span>클로즈업</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 라이트박스 -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="닫기">&times;</button>
+        <button class="lightbox-prev" aria-label="이전">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15,18 9,12 15,6"/>
+            </svg>
+        </button>
+        <button class="lightbox-next" aria-label="다음">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9,18 15,12 9,6"/>
+            </svg>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+        </div>
+    </div>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="footer-logo-text">VOID</span>
+                <span class="footer-logo-sub">차태혁</span>
+            </div>
+            <div class="footer-links">
+                <a href="https://drive.proton.me/urls/E90JMWJWVM#J6BW3T5yyNX0" target="_blank" class="footer-download">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                        <polyline points="7,10 12,15 17,10"/>
+                        <line x1="12" y1="15" x2="12" y2="3"/>
+                    </svg>
+                    캐릭터 다운로드
+                </a>
+            </div>
+            <p class="footer-copyright">
+                S급 헌터와 감각 공유중입니다 — 차태혁
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
